@@ -12,9 +12,9 @@ dist/
 # testing
 coverage/
 
-# env
-.env*.local
-.env
+# env (an .env.example with no real values may be committed)
+.env*
+!.env.example
 
 # misc
 .DS_Store
