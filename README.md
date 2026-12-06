@@ -15,6 +15,8 @@ Personal website with tools and experiments.
 - **True Cost of a Car**: compares two cars by what they really cost.
 - **Work Backward**: works out when to start each step to arrive on time.
 - **Emoji Search**: finds any emoji by name, keyword or category, and copies it.
+- **Recipe Keeper**: imports recipes from a link, a bookmark button or pasted text into
+  one clean layout, with servings scaling and a cook mode. Saved in the browser.
 - **Agentic Dev**: a sourced guide to loops, harnesses and recommended tools.
 - **Spotify Tracker**: coming soon.
 - **Docs**: the Markdown files listed in `lib/docs.ts`, published at `/docs`, plus a

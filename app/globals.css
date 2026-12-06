@@ -10,6 +10,7 @@
   --accent: #0d7a63;
   --accent-soft: #e0f2ec;
   --on-accent: #ffffff;
+  --highlight: #fde68a;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -23,6 +24,7 @@
     --accent: #4ad6b0;
     --accent-soft: #15332b;
     --on-accent: #06211a;
+    --highlight: #5c4813;
   }
 }
 
@@ -36,6 +38,7 @@
   --color-accent: var(--accent);
   --color-accent-soft: var(--accent-soft);
   --color-on-accent: var(--on-accent);
+  --color-highlight: var(--highlight);
   --font-sans: var(--font-geist), ui-sans-serif, system-ui, sans-serif;
   --font-mono: var(--font-geist-mono), ui-monospace, monospace;
 }

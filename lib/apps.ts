@@ -6,6 +6,7 @@ import { todos as dotaTrackerTodos } from "./dota-tracker/todos";
 import { todos as emojiSearchTodos } from "./emoji-search/todos";
 import { todos as heroRouletteTodos } from "./hero-roulette/todos";
 import { todos as lunchRouletteTodos } from "./lunch-roulette/todos";
+import { todos as recipeKeeperTodos } from "./recipe-keeper/todos";
 import type { TodoCard } from "./todos";
 import { todos as workBackwardTodos } from "./work-backward/todos";
 
@@ -59,6 +60,15 @@ export const apps: AppEntry[] = [
     description: "Spin your own list of places. Vetoes come with punishments.",
     kind: "Toy",
     todos: lunchRouletteTodos,
+  },
+  {
+    slug: "recipe-keeper",
+    name: "Recipe Keeper",
+    status: "available",
+    icon: "🍳",
+    description: "Import recipes from any site into one clean layout, then cook from them.",
+    kind: "Tool",
+    todos: recipeKeeperTodos,
   },
   {
     slug: "car-cost",

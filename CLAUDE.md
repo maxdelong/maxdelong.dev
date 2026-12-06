@@ -34,6 +34,10 @@ from one another. Registering an app takes one entry in `lib/apps.ts`.
   in `lib/emoji-search/search.ts`
 - `agentic-dev` — dated research snapshot; content and sources are in `lib/agentic-dev/`.
   Update `LAST_CHECKED` when changing it, and only cite sources that were actually read
+- `recipe-keeper` — imports recipes into a standard layout and saves them in the
+  browser. Spec is `specs/009-recipe-keeper/`. Without structured data, Claude Haiku
+  reads the page text (`lib/recipe-keeper/ai.ts`) under a daily token limit; it needs
+  a local `ant auth login` or `ANTHROPIC_API_KEY` and falls back to a text guess without one
 - `spotify-tracker` — coming-soon placeholder
 - `docs` — publishes Markdown files listed in `lib/docs.ts` at `/docs`
 

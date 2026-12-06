@@ -13,6 +13,10 @@ Site-wide work to do later. Improvements to a specific app live with its code in
   requires the `check` job, so a PR with failing checks can't be merged. Allow
   a bypass if direct pushes to `main` should keep working.
 
+- **Family sign-in.** The site is meant for family, but anyone with the link can
+  use it. Add a simple sign-in (or Vercel Deployment Protection) before turning on
+  anything that costs money, such as Recipe Keeper's AI reading.
+
 ## Dependencies
 
 - **Bump TypeScript to 7** once `typescript-eslint` supports it (it currently
