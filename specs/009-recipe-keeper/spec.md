@@ -244,8 +244,8 @@ changes stuck; search for a word from one title and one ingredient.
 **Edit and find**
 
 - **FR-015**: Visitors MUST be able to edit every field of a saved recipe and add a
-  free-text personal note. Every recipe page shows a Notes section that can be
-  written in directly, without opening the full edit form. Notes support
+  free-text personal note. Every recipe page shows a Notes section, above the
+  ingredients, that can be written in directly, without opening the full edit form. Notes support
   headings, bold, italic, strikethrough, highlight, links, bulleted, numbered and
   checklist items (tickable without editing), undo/redo and a preview. Cook mode
   shows them with the ingredients.

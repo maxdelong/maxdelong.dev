@@ -14,6 +14,8 @@
   a scrollbar, bigger tag and folder buttons when choosing them, "Edit folders &
   tags" moved below the recipes, and cook mode's top bar on one line. The bookmark
   button only shows on computers, since phones have no bookmarks bar.
+- Notes sit right under the photo and Start cooking, above the ingredients, so
+  your tips are the first thing you see.
 
 ### Recipe Keeper
 
