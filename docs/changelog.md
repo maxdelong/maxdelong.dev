@@ -1,5 +1,42 @@
 # Changelog
 
+## December 2026
+
+### Recipe Keeper
+
+- New app: paste a link from a recipe site and get just the recipe, in the same clean
+  layout every time. It's saved in your browser, with no account.
+- For sites that block the link import, a "Save to Recipe Keeper" bookmark button
+  reads the page you're already on. You can also paste a recipe's text, like a social
+  media caption, or type it in.
+- Change the servings and the amounts update. Tick off ingredients and steps as you
+  go, or start cook mode for one big step at a time with the screen kept awake.
+- Each step shows the amounts it uses beside it, in cook mode too. The recipe photo
+  sits smaller, next to the title.
+- Every recipe has a Notes section you can write in straight from the recipe page. It
+  has headings, bold, italic, strikethrough, highlight, links, bulleted and numbered
+  lists, checklists you can tick off, undo and redo, and a preview. Cook mode shows
+  it alongside the ingredients.
+- Export all your recipes to a file, and import it back in this browser or another
+  one. Importing adds what's missing and keeps the newest edit of each recipe. It
+  never deletes anything, never duplicates recipes when you import again, never
+  lets an old backup overwrite newer notes, and doesn't bring back recipes you
+  deleted unless you ask. An import can be undone. The library shows when you last
+  exported.
+- Folders and tags. Folders are where you keep recipes: "Save to folder" on a
+  recipe puts it in Dinner, Favorites or your own, and the library has a row of
+  folders. Tags say what a recipe is, from your own list that starts with basics
+  like Chinese, American, Mexican, Chicken and Salmon. Tags show on recipe cards,
+  tapping one shows every recipe with it, and tags named in the recipe are
+  suggested first. Search finds tags too, and a recipe added while a folder is
+  open goes in that folder. Rename, add or delete them from "Edit folders & tags";
+  deleting one never deletes a recipe. Backups carry them, including renames, and
+  importing matches them by name so nothing doubles up.
+- When a page or a pasted caption has no recipe data, AI reads the recipe out of the
+  text, including the recipe's own tips for Notes, and the review screen says so.
+  For now this only runs on a local copy of the site; the live site uses the
+  page-text guess.
+
 ## November 2026
 
 ### Agentic Dev
