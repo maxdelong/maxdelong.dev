@@ -189,6 +189,9 @@ export function RecipeView({
       </header>
       </div>
 
+      {/* Notes come before the ingredients, so tips and changes are seen before cooking starts. */}
+      <Notes note={recipe.note} onSave={onNoteChange} />
+
       <div role="tablist" aria-label="Recipe sections" className="flex rounded-full bg-hover p-1 lg:hidden">
         {tabButton("ingredients", "Ingredients", recipe.ingredients.filter((line) => !isSubheading(line)).length)}
         {tabButton("steps", "Steps", recipe.steps.length)}
@@ -286,8 +289,6 @@ export function RecipeView({
           )}
         </section>
       </div>
-
-      <Notes note={recipe.note} onSave={onNoteChange} />
 
       {cooking && (
         <CookMode
