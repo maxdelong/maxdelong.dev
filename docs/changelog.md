@@ -2,6 +2,19 @@
 
 ## December 2026
 
+### Site
+
+- App pages no longer show their to-do cards underneath, so nothing gets in the way
+  of using them. Every app's possible improvements are still on the
+  [to-do list](/docs/todos).
+
+### Recipe Keeper
+
+- Tidier on phones: a shorter search box, folder and tag rows that scroll without
+  a scrollbar, bigger tag and folder buttons when choosing them, "Edit folders &
+  tags" moved below the recipes, and cook mode's top bar on one line. The bookmark
+  button only shows on computers, since phones have no bookmarks bar.
+
 ### Recipe Keeper
 
 - New app: paste a link from a recipe site and get just the recipe, in the same clean

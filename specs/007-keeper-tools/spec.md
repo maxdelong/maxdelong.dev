@@ -38,7 +38,7 @@
 
 ### To-do lists
 
-- **FR-009**: Each available app MUST keep its possible improvements in `lib/<slug>/todos.ts`, and show them as cards on its page.
+- **FR-009**: Each available app MUST keep its possible improvements in `lib/<slug>/todos.ts`, which appear as cards on `/docs/todos` (not on the app's own page, since 2026-12-05).
 - **FR-010**: Each app's entry in `lib/apps.ts` MUST require its to-do list, and `/docs/todos` MUST be built from those entries, so there's only one copy to update.
 
 ## Assumptions

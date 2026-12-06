@@ -42,7 +42,8 @@ function BookmarkButton() {
   }
 
   return (
-    <section className="rounded-2xl bg-hover p-4">
+    // Phones have no bookmarks bar to drag this to, so it only shows on wider screens.
+    <section className="hidden rounded-2xl bg-hover p-4 sm:block">
       <h3 className="text-sm font-semibold text-ink">Save from any site</h3>
       <p className="mt-1 text-[13px] leading-snug text-muted">
         Works even on sites that block the link import. Drag this button to your bookmarks bar, then

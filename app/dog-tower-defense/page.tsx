@@ -1,8 +1,6 @@
 import type { Metadata } from "next";
 import { GameCanvas } from "@/components/dog-tower-defense/GameCanvas";
 import { PageHeader } from "@/components/PageHeader";
-import { TodoCards } from "@/components/TodoCards";
-import { todos } from "@/lib/dog-tower-defense/todos";
 
 export const metadata: Metadata = {
   title: "Dog Tower Defense",
@@ -11,12 +9,9 @@ export const metadata: Metadata = {
 
 export default function DogTowerDefensePage() {
   return (
-    <div className="flex flex-col gap-6">
-      <div>
-        <PageHeader title="Dog Tower Defense" description="Keep everything off the porch for twenty rounds." />
-        <GameCanvas />
-      </div>
-      <TodoCards cards={todos} />
+    <div>
+      <PageHeader title="Dog Tower Defense" description="Keep everything off the porch for twenty rounds." />
+      <GameCanvas />
     </div>
   );
 }

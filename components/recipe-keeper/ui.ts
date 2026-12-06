@@ -14,3 +14,6 @@ export const INPUT =
   "w-full rounded-xl border border-line bg-canvas px-3 py-2 text-sm text-ink placeholder:text-muted focus:border-accent focus:outline-none";
 export const LABEL = "flex flex-col gap-1 text-xs font-medium text-muted";
 export const NOTICE = "rounded-xl border border-line bg-panel px-3 py-2.5 text-sm text-ink";
+/** A row of chips that scrolls sideways on narrow screens, without a scrollbar. */
+export const CHIP_ROW =
+  "-mx-1 flex items-center gap-1.5 overflow-x-auto px-1 pb-1 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden";

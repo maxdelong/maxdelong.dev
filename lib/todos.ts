@@ -1,7 +1,7 @@
 /**
  * A possible improvement to an app. Each app lists its own in `lib/<slug>/todos.ts`
- * and passes them to its entry in `lib/apps.ts`. The app's page and the central
- * /docs/todos page both read from there, so there's only one copy to keep current.
+ * and passes them to its entry in `lib/apps.ts`. The /docs/todos page reads them from
+ * there. App pages don't show them, so they don't get in the way of using the app.
  */
 export interface TodoCard {
   title: string;
