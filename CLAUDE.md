@@ -42,7 +42,7 @@ from one another. Registering an app takes one entry in `lib/apps.ts`.
 - `docs` — publishes Markdown files listed in `lib/docs.ts` at `/docs`
 
 Each app keeps its possible improvements in `lib/<slug>/todos.ts`. Its `lib/apps.ts`
-entry must include them, which feeds the cards on its page and `/docs/todos`. Change
+entry must include them, which feeds `/docs/todos`; app pages don't show them. Change
 the app's list rather than adding a second copy, and put site-wide work in
 `BACKLOG.md`.
 

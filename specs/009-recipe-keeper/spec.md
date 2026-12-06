@@ -275,7 +275,7 @@ changes stuck; search for a word from one title and one ingredient.
 
 - **FR-017**: Recipe Keeper MUST appear as an app on the site alongside the existing
   apps and follow the site's existing conventions, including a to-do list of
-  possible improvements shown on its page.
+  possible improvements shown on `/docs/todos`.
 
 ### Key Entities
 

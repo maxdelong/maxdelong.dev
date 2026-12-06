@@ -4,7 +4,7 @@ import Link from "next/link";
 import { type FormEvent, type ReactNode, useState } from "react";
 import { labelsFor, MAX_LABEL_NAME, suggestTags, toggleId } from "@/lib/recipe-keeper/labels";
 import type { Label, LabelKind, Labels, Recipe } from "@/lib/recipe-keeper/types";
-import { GHOST, INPUT, SECONDARY } from "./ui";
+import { CHIP_ROW, GHOST, INPUT, SECONDARY } from "./ui";
 
 const NAMES: Record<LabelKind, { one: string; title: string; placeholder: string }> = {
   folders: { one: "folder", title: "Folders", placeholder: "New folder" },
@@ -82,7 +82,7 @@ function FolderList({
         <ul className="flex flex-col">
           {folders.map((folder) => (
             <li key={folder.id}>
-              <label className="flex cursor-pointer items-center gap-3 rounded-lg px-1 py-1.5 text-sm text-ink hover:bg-hover">
+              <label className="flex cursor-pointer items-center gap-3 rounded-lg px-1 py-2.5 text-sm text-ink hover:bg-hover sm:py-1.5">
                 <input
                   type="checkbox"
                   checked={selected.includes(folder.id)}
@@ -141,7 +141,7 @@ export function RecipeLabels({
         type="button"
         aria-pressed={on}
         onClick={() => onChange("tags", toggleId(recipe.tagIds, tag.id))}
-        className={`rounded-full px-2.5 py-1 text-xs font-medium transition-colors ${
+        className={`rounded-full px-3 py-1.5 text-sm font-medium transition-colors sm:px-2.5 sm:py-1 sm:text-xs ${
           on ? "bg-accent text-on-accent" : "bg-accent-soft text-ink hover:opacity-80"
         }`}
       >
@@ -177,7 +177,7 @@ export function RecipeLabels({
           type="button"
           onClick={() => toggle("tags")}
           aria-expanded={open === "tags"}
-          className={`${GHOST} px-2 py-1 text-xs`}
+          className="rounded-full border border-dashed border-line px-2.5 py-1 text-xs font-medium text-muted transition-colors hover:bg-hover hover:text-ink"
         >
           {tags.length > 0 ? "Edit tags" : "+ Add tags"}
         </button>
@@ -242,7 +242,6 @@ export function LibraryFilters({
   total,
   onFolder,
   onTags,
-  manage,
 }: Readonly<{
   labels: Labels;
   folderId: string | null;
@@ -252,13 +251,12 @@ export function LibraryFilters({
   total: number;
   onFolder: (id: string | null) => void;
   onTags: (ids: string[]) => void;
-  manage: ReactNode;
 }>) {
   const usedTags = labels.tags.filter((tag) => tagCounts.has(tag.id) || tagIds.includes(tag.id));
   const count = (value: number | undefined) => <span className="opacity-70">{value ?? 0}</span>;
   return (
     <div className="flex flex-col gap-2">
-      <div role="group" aria-label="Folders" className="-mx-1 flex items-center gap-1.5 overflow-x-auto px-1 pb-1">
+      <div role="group" aria-label="Folders" className={CHIP_ROW}>
         <button type="button" aria-pressed={folderId === null} onClick={() => onFolder(null)} className={pill(folderId === null)}>
           All recipes {count(total)}
         </button>
@@ -274,10 +272,9 @@ export function LibraryFilters({
             {folder.name} {count(folderCounts.get(folder.id))}
           </button>
         ))}
-        {manage}
       </div>
       {usedTags.length > 0 && (
-        <div role="group" aria-label="Filter by tag" className="-mx-1 flex items-center gap-1.5 overflow-x-auto px-1 pb-1">
+        <div role="group" aria-label="Filter by tag" className={CHIP_ROW}>
           <span className="shrink-0 pr-0.5 text-xs font-medium text-muted">Tags</span>
           {usedTags.map((tag) => {
             const on = tagIds.includes(tag.id);

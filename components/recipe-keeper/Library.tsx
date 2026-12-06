@@ -229,7 +229,7 @@ export function Library() {
           <input
             type="search"
             aria-label="Search recipes"
-            placeholder="Search by name, ingredient or tag"
+            placeholder="Search recipes"
             value={query}
             onChange={(event) => setQuery(event.target.value)}
             className={`${INPUT} rounded-full`}
@@ -274,27 +274,6 @@ export function Library() {
           total={recipes.length}
           onFolder={chooseFolder}
           onTags={setTagFilter}
-          manage={
-            <button
-              type="button"
-              onClick={() => setManaging(!managing)}
-              aria-expanded={managing}
-              className={`${GHOST} shrink-0 px-2 py-1 text-xs`}
-            >
-              {managing ? "Done" : "Edit folders & tags"}
-            </button>
-          }
-        />
-      )}
-      {managing && (
-        <ManageLabels
-          labels={labels}
-          folderCounts={folderCounts}
-          tagCounts={tagCounts}
-          onCreate={createLabel}
-          onRename={renameLabel}
-          onDelete={deleteLabel}
-          onClose={() => setManaging(false)}
         />
       )}
 
@@ -327,9 +306,28 @@ export function Library() {
       )}
 
       {recipes.length > 0 && (
-        <p className="text-xs text-muted">
-          {recipes.length} {recipes.length === 1 ? "recipe" : "recipes"}, saved in this browser only.
-        </p>
+        <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-1">
+          <p className="text-xs text-muted">
+            {recipes.length} {recipes.length === 1 ? "recipe" : "recipes"}, saved in this browser only.
+          </p>
+          {/* The panel has its own Done button, so this one hides while it's open. */}
+          {!managing && (
+            <button type="button" onClick={() => setManaging(true)} className={`${GHOST} -mr-3 text-xs`}>
+              Edit folders & tags
+            </button>
+          )}
+        </div>
+      )}
+      {managing && (
+        <ManageLabels
+          labels={labels}
+          folderCounts={folderCounts}
+          tagCounts={tagCounts}
+          onCreate={createLabel}
+          onRename={renameLabel}
+          onDelete={deleteLabel}
+          onClose={() => setManaging(false)}
+        />
       )}
 
       <Backup recipes={recipes} onImport={importRecipes} onUndo={undoImport} />

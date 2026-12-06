@@ -88,4 +88,4 @@ http://localhost:3000/recipe-keeper.
     file: it's left out, and "Add the deleted one back" restores it. After any
     import, "Undo import" puts things back.
 15. **Site integration (FR-017)**: Recipe Keeper appears in the sidebar and on
-   the home page. Its to-do cards show on its page and on `/docs/todos`.
+   the home page. Its to-do cards show on `/docs/todos`, not on its own page.

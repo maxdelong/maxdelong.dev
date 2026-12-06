@@ -26,7 +26,8 @@ and home page pick it up from there.
 
 Each app lists its possible improvements in `lib/<slug>/todos.ts`, and that's the only
 copy. Its entry in `lib/apps.ts` has to include the list, which then appears on the
-app's page and on the central [to-do list](/docs/todos).
+central [to-do list](/docs/todos). App pages leave them out, so they don't get in the
+way of using the app.
 
 ## Run it locally
 

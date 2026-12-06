@@ -5,10 +5,8 @@ import { Ladder } from "@/components/agentic-dev/Ladder";
 import { LoopCheck } from "@/components/agentic-dev/LoopCheck";
 import { MetrChart } from "@/components/agentic-dev/MetrChart";
 import { ToolPicker } from "@/components/agentic-dev/ToolPicker";
-import { TodoCards } from "@/components/TodoCards";
 import { LAST_CHECKED, NEWS, PLAYBOOK, REALITY_CHECKS, STACK, TOOLS } from "@/lib/agentic-dev/content";
 import { citationNumber, SOURCE_IDS, SOURCES } from "@/lib/agentic-dev/sources";
-import { todos } from "@/lib/agentic-dev/todos";
 
 export const metadata: Metadata = {
   title: "Agentic Dev",
@@ -257,8 +255,6 @@ export default function AgenticDevPage() {
           report and ADTmag&apos;s loop engineering article.
         </p>
       </Section>
-
-      <TodoCards cards={todos} />
     </div>
   );
 }

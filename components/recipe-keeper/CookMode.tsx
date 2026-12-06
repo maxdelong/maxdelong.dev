@@ -83,15 +83,15 @@ export function CookMode({
       className="fixed inset-0 z-50 flex flex-col bg-canvas text-ink"
     >
       <div className="flex items-center justify-between gap-3 px-4 pt-4">
-        <button type="button" onClick={onClose} className={SECONDARY} aria-label="Exit cook mode">
+        <button type="button" onClick={onClose} className={`${SECONDARY} shrink-0`} aria-label="Exit cook mode">
           ✕ <span className="hidden sm:inline">Exit</span>
         </button>
-        <p className="truncate text-sm font-medium text-muted">{title}</p>
+        <p className="min-w-0 flex-1 truncate text-sm font-medium text-muted">{title}</p>
         <button
           type="button"
           onClick={() => setShowIngredients(!showIngredients)}
           aria-expanded={showIngredients}
-          className={SECONDARY}
+          className={`${SECONDARY} shrink-0 whitespace-nowrap`}
         >
           {note ? "Ingredients & notes" : "Ingredients"}
         </button>
@@ -134,7 +134,11 @@ export function CookMode({
             <ul className="mt-2 flex flex-col text-[15px]">
               {ingredients.map((line, i) => (
                 <li key={i} className="border-b border-line py-2">
-                  <span className={/:$/.test(line) ? "text-xs font-semibold text-muted uppercase" : ""}>{line}</span>
+                  {/:$/.test(line) ? (
+                    <span className="text-xs font-semibold tracking-wide text-muted uppercase">{line.replace(/:$/, "")}</span>
+                  ) : (
+                    line
+                  )}
                 </li>
               ))}
             </ul>
